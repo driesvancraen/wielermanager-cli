@@ -1,0 +1,1 @@
+cyclists.json: https://wielermanager.sporza.be/api/vrjr-m-26/cyclistsN
